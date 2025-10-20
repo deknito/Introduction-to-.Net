@@ -1,0 +1,24 @@
+# Archivos de base de datos SQLite
+*.db
+*.db-shm
+*.db-wal
+
+# Binarios y builds
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+
+# Archivos de IDE
+.vs/
+.idea/
+*.user
+*.suo
+
+# Logs
+*.log
+logs/
+
+# Configuraciones locales
+appsettings.Development.json
